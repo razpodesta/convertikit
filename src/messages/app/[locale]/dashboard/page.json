@@ -1,0 +1,65 @@
+{
+  "en-US": {
+    "breadcrumbs": {
+      "dashboard": "Home"
+    },
+    "welcomeHero": {
+      "title": "What will we design today, {username}?",
+      "title_rich": "What will we create today, <italic>{firstName}</italic>?",
+      "searchPlaceholder": "Personalize your campaigns however you want",
+      "tabs": {
+        "myDesigns": "My Designs",
+        "templates": "Templates",
+        "aiTools": "AI Tools"
+      }
+    },
+    "RecentActivity": {
+      "title": "Recent Designs",
+      "cardAriaLabel": "Continue working on {campaignName}",
+      "lastEdited": "Last edited",
+      "no_recent_activity": "No recent activity to show."
+    }
+  },
+  "es-ES": {
+    "breadcrumbs": {
+      "dashboard": "Inicio"
+    },
+    "welcomeHero": {
+      "title": "¿Qué vamos a diseñar hoy, {username}?",
+      "title_rich": "¿Qué vamos a crear hoy, <italic>{firstName}</italic>?",
+      "searchPlaceholder": "Personaliza tus campañas como quieras",
+      "tabs": {
+        "myDesigns": "Mis Diseños",
+        "templates": "Plantillas",
+        "aiTools": "Herramientas IA"
+      }
+    },
+    "RecentActivity": {
+      "title": "Diseños Recientes",
+      "cardAriaLabel": "Continuar trabajando en {campaignName}",
+      "lastEdited": "Última edición",
+      "no_recent_activity": "No hay actividad reciente para mostrar."
+    }
+  },
+  "pt-BR": {
+    "breadcrumbs": {
+      "dashboard": "Início"
+    },
+    "welcomeHero": {
+      "title": "O que vamos criar hoje, {username}?",
+      "title_rich": "O que vamos criar hoje, <italic>{firstName}</italic>?",
+      "searchPlaceholder": "Personalize suas campanhas como quiser",
+      "tabs": {
+        "myDesigns": "Meus Designs",
+        "templates": "Modelos",
+        "aiTools": "Ferramentas de IA"
+      }
+    },
+    "RecentActivity": {
+      "title": "Designs Recentes",
+      "cardAriaLabel": "Continuar trabalhando em {campaignName}",
+      "lastEdited": "Última edição",
+      "no_recent_activity": "Nenhuma atividade recente para mostrar."
+    }
+  }
+}

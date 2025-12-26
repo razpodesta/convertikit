@@ -1,0 +1,65 @@
+{
+  "en-US": {
+    "title": "Privacy and Personal Data Protection Policy",
+    "content": {
+      "0": {
+        "title": "1. Introduction",
+        "body": {
+          "0": "MetaShark Tech, through its business processes, understands, respects, and protects the Privacy and Personal Data of its Clients, Collaborators, Suppliers, Service Providers, Third Parties, or other Related Parties, regardless of the format and medium (physical documents and digital documents) of Processing.",
+          "1": "In this context, this Privacy and Personal Data Protection Policy aims to clearly indicate the guidelines and main rules for the Processing of Personal Data by MetaShark Tech, in accordance with applicable legislation.",
+          "2": "This Policy may be updated at any time, without prior notice."
+        }
+      },
+      "1": {
+        "title": "2. Scope",
+        "body": {
+          "0": "This Policy applies to the Processing of Personal Data collected and processed in Brazil, regardless of whether the Processing occurs in national territory or abroad.",
+          "1": "This Policy is applicable to all companies of MetaShark Tech, as well as to all Clients, Collaborators, Partners, and Third Parties of MetaShark Tech and/or any natural or legal person who may play the role of Data Controller and/or Operator, where MetaShark Tech has the role of Controller and/or Operator.",
+          "2": "This Policy is an integral part of the Terms of Use and Conditions available on all MetaShark Tech platforms and subjects all Personal Data Processing activities under the responsibility of MetaShark Tech."
+        }
+      }
+    }
+  },
+  "es-ES": {
+    "title": "Política de Privacidad y Protección de Datos Personales",
+    "content": {
+      "0": {
+        "title": "1. Introducción",
+        "body": {
+          "0": "MetaShark Tech, a través de sus procesos de negocio, entiende, respeta y protege la Privacidad y los Datos Personales de sus Clientes, Colaboradores, Proveedores, Prestadores de Servicios, Terceros u otras Partes Relacionadas, independientemente del formato y medio (documentos físicos y documentos digitales) de Tratamiento.",
+          "1": "En este contexto, la presente Política de Privacidad y Protección de Datos Personales tiene como objetivo indicar de forma clara las directrices y principales reglas para el Tratamiento de Datos Personales por parte de MetaShark Tech, de acuerdo con la legislación aplicable.",
+          "2": "La presente Política podrá ser actualizada en cualquier momento, sin previo aviso."
+        }
+      },
+      "1": {
+        "title": "2. Alcance",
+        "body": {
+          "0": "La presente Política se aplica al Tratamiento de Datos Personales recopilados y tratados en Brasil, independientemente de si el Tratamiento ocurre en territorio nacional o en el extranjero.",
+          "1": "Esta Política es aplicable a todas las empresas de MetaShark Tech, así como a todos los Clientes, Colaboradores, Socios y Terceros de MetaShark Tech y/o a cualquier persona física o jurídica que desempeñe el papel de Titular y/o Encargado del Tratamiento de Datos Personales, donde MetaShark Tech tenga el papel de Responsable y/o Encargado.",
+          "2": "Esta Política es parte integrante de los Términos de Uso y Condiciones disponibles en todas las plataformas de MetaShark Tech y sujeta todas las actividades de Tratamiento de Datos Personales bajo la responsabilidad de MetaShark Tech."
+        }
+      }
+    }
+  },
+  "pt-BR": {
+    "title": "Política de Privacidade e Proteção de Dados Pessoais",
+    "content": {
+      "0": {
+        "title": "1. Introdução",
+        "body": {
+          "0": "A MetaShark Tech, por seus processos de negócio, entende, respeita e protege a Privacidade e os Dados Pessoais, sejam dados de seus Clientes, Colaboradores, Fornecedores, Prestadores de Serviços, Terceiros ou de outras Partes Relacionadas, independente do formato e meio (documentos físicos e documentos digitais) de Tratamento.",
+          "1": "Nesse contexto, a presente Política de Privacidade e Proteção de Dados Pessoais tem como objetivo indicar de forma clara as diretrizes e principais regras para o Tratamento de Dados Pessoais pela MetaShark Tech, nos termos da legislação aplicável.",
+          "2": "A presente Política poderá ser atualizada a qualquer momento, sem aviso prévio."
+        }
+      },
+      "1": {
+        "title": "2. A quem se aplica a Política?",
+        "body": {
+          "0": "A presente Política se aplica ao Tratamento de Dados Pessoais coletados e tratados no Brasil, independentemente se o Tratamento ocorrer em território nacional ou no exterior.",
+          "1": "Esta Política é aplicável a todas as empresas da MetaShark Tech, bem como a todos os Clientes, Colaboradores, Parceiros e Terceiros da MetaShark Tech e/ou a qualquer pessoa física ou jurídica que venha desempenhar o papel de Titular e/ou Operador de Dados Pessoais, onde a MetaShark Tech tenha o papel de Controlador e/ou Operador.",
+          "2": "Esta Política é parte integrante dos Termos de Uso e Condições disponíveis em todas as plataformas da MetaShark Tech e sujeita todas as atividades de Tratamento de Dados Pessoais sob responsabilidade da MetaShark Tech."
+        }
+      }
+    }
+  }
+}

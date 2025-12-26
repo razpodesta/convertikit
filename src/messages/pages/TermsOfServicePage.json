@@ -1,0 +1,62 @@
+{
+  "en-US": {
+    "title": "Terms of Service",
+    "content": {
+      "0": {
+        "title": "1. Acceptance of Terms",
+        "body": {
+          "0": "PLEASE READ THESE TERMS CAREFULLY BEFORE ACCESSING OR USING THE SERVICES AVAILABLE ON THIS PLATFORM. CONTINUED NAVIGATION ON THE METASHARK TECH PLATFORMS AND ENJOYMENT OF ALL ITS FUNCTIONALITIES DEPENDS ON YOUR ACCEPTANCE OF THESE TERMS AND CONDITIONS OF USE AND THE METASHARK TECH PRIVACY POLICY.",
+          "1": "Ensure you have read and understood the provisions herein before starting to use the application and/or website ('Platform'). Acceptance of the conditions contained herein is essential for you to access the services and products of MetaShark Tech via the Platform. If you do not agree, unfortunately, you will not be able to use the services available through this channel."
+        }
+      },
+      "1": {
+        "title": "2. Definitions",
+        "body": {
+          "0": "Terms starting with capital letters will have the meanings specified in the Privacy Policy, unless otherwise provided herein and/or in the Privacy Policy.",
+          "1": "Whenever the words 'include', 'includes', 'including', or 'inclusive' are used in these Terms and Conditions of Use, they shall be interpreted as being followed by the words 'without limitation'.",
+          "2": "Any reference to laws presupposes the text of the law and all complementary legislation related to that law in force on the date of issuance of this Term. Any legal change should generate appropriate adjustments in this Term but always in accordance with its basic precepts, as defined by MetaShark Tech."
+        }
+      }
+    }
+  },
+  "es-ES": {
+    "title": "Términos de Servicio",
+    "content": {
+      "0": {
+        "title": "1. Aceptación de los Términos",
+        "body": {
+          "0": "POR FAVOR, LEA CON ATENCIÓN ESTOS TÉRMINOS ANTES DE ACCEDER O USAR LOS SERVICIOS DISPONIBLES EN ESTA PLATAFORMA. LA CONTINUACIÓN DE LA NAVEGACIÓN EN LAS PLATAFORMAS DE METASHARK TECH Y EL DISFRUTE DE TODAS SUS FUNCIONALIDADES DEPENDE DE SU ACEPTACIÓN DE LOS PRESENTES TÉRMINOS Y CONDICIONES DE USO Y DE LA POLÍTICA DE PRIVACIDAD DE METASHARK TECH.",
+          "1": "Asegúrese de haber leído y entendido las disposiciones aquí contenidas antes de iniciar la utilización de la aplicación y/o sitio web ('Plataforma'). La aceptación de las condiciones aquí contenidas es esencial para que pueda acceder a los servicios y productos de MetaShark Tech, vía Plataforma. En caso de no estar de acuerdo, lamentablemente, no será posible disfrutar de los servicios disponibles a través de este canal."
+        }
+      },
+      "1": {
+        "title": "2. Definiciones",
+        "body": {
+          "0": "Los términos iniciados con letras mayúsculas tendrán los significados especificados en la Política de Privacidad, excepto si se prevé de otra forma aquí y/o en la Política de Privacidad.",
+          "1": "Siempre que las palabras 'incluir', 'incluye', 'inclusive' o 'incluyendo' se utilicen en estos Términos y Condiciones de Uso, deberán ser interpretadas como sucedidas por las palabras 'sin limitación'.",
+          "2": "Cualquier referencia a leyes presupone el texto de la ley y toda la legislación complementaria relacionada con esa ley en vigor en la fecha de emisión de este Término. Cualquier cambio legal deberá generar los ajustes adecuados en este Término pero siempre de acuerdo con sus preceptos básicos, según lo definido por MetaShark Tech."
+        }
+      }
+    }
+  },
+  "pt-BR": {
+    "title": "Termos de Serviço",
+    "content": {
+      "0": {
+        "title": "1. Aceitação dos Termos",
+        "body": {
+          "0": "POR FAVOR, LEIA COM ATENÇÃO ESTES TERMOS ANTES DE ACESSAR OU USAR OS SERVIÇOS DISPONÍVEIS NESTA PLATAFORMA. A CONTINUAÇÃO DA NAVEGAÇÃO NAS PLATAFORMAS DA METASHARK TECH E FRUIÇÃO DE TODAS AS SUAS FUNCIONALIDADES DEPENDE DA SUA ACEITAÇÃO AOS PRESENTES TERMOS E CONDIÇÕES DE USO E À POLÍTICA DE PRIVACIDADE DA METASHARK TECH.",
+          "1": "Certifique-se de ter lido e entendido as disposições aqui contidas antes de iniciar a utilização do aplicativo e/ou website ('Plataforma'). O aceite às condições aqui contidas é essencial para que possa acessar os serviços e produtos da MetaShark Tech, via Plataforma. Caso не esteja de acordo, infelizmente, não será possível usufruir dos serviços disponíveis por meio desse canal."
+        }
+      },
+      "1": {
+        "title": "2. Definições",
+        "body": {
+          "0": "Os termos iniciados em letras maiúsculas terão os significados especificados na Política de Privacidade, exceto se de outra forma aqui e/ou na Política de Privacidade previsto.",
+          "1": "Sempre que as palavras 'incluir', 'inclui', 'inclusive' ou 'incluindo' são utilizadas neste Termo e Condição de Uso, elas deverão ser interpretadas como sendo sucedidas pelas palavras 'sem limitação'.",
+          "2": "Qualquer referência a leis pressupõe o texto da lei e toda legislação complementar relacionada àquela lei em vigor na data da emissão deste Termo. Qualquer alteração legal deverá gerar os ajustes adequados neste Termo mas sempre de acordo com seus preceitos básicos, conforme definido pela MetaShark Tech."
+        }
+      }
+    }
+  }
+}

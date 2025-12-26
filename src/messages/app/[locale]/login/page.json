@@ -1,0 +1,43 @@
+
+{
+  "en-US": {
+    "metadataTitle": "Sign In",
+    "title": "Welcome back to ConvertiKit",
+    "subtitle": "Enter your credentials to access your dashboard.",
+    "email_label": "Email Address",
+    "password_label": "Password",
+    "forgot_password_link": "Forgot your password?",
+    "signInButton": "Sign In",
+    "signInButton_pending": "Signing In...",
+    "signInWith": "Or continue with",
+    "signInWithProvider": "Continue with {provider}",
+    "dontHaveAccount": "Don't have an account? <strong>Sign up</strong>"
+  },
+  "es-ES": {
+    "metadataTitle": "Iniciar Sesión",
+    "title": "Bienvenido de nuevo a ConvertiKit",
+    "subtitle": "Introduce tus credenciales para acceder a tu panel.",
+    "email_label": "Dirección de Correo Electrónico",
+    "password_label": "Contraseña",
+    "forgot_password_link": "¿Olvidaste tu contraseña?",
+    "signInButton": "Iniciar Sesión",
+    "signInButton_pending": "Iniciando Sesión...",
+    "signInWith": "O continuar con",
+    "signInWithProvider": "Continuar con {provider}",
+    "dontHaveAccount": "¿No tienes una cuenta? <strong>Regístrate</strong>"
+  },
+  "pt-BR": {
+    "metadataTitle": "Entrar",
+    "title": "Bem-vindo de volta à ConvertiKit",
+    "subtitle": "Insira suas credenciais para acessar seu painel.",
+    "email_label": "Endereço de E-mail",
+    "password_label": "Senha",
+    "forgot_password_link": "Esqueceu sua senha?",
+    "signInButton": "Entrar",
+    "signInButton_pending": "Entrando...",
+    "signInWith": "Ou continue com",
+    "signInWithProvider": "Continuar com {provider}",
+    "dontHaveAccount": "Não tem uma conta? <strong>Cadastre-se</strong>"
+  }
+}
+

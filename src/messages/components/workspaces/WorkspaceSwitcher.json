@@ -1,0 +1,147 @@
+
+{
+  "en-US": {
+    "selectWorkspace_label": "Select workspace",
+    "search_placeholder": "Search workspace...",
+    "empty_results": "Workspace not found.",
+    "createWorkspace_button": "Create Workspace",
+    "inviteMember_button": "Invite Member",
+    "inviteMember_description": "Invite a new member to your workspace <strong>{workspaceName}</strong>.",
+    "workspaceSettings_button": "Workspace Settings",
+    "deleteWorkspace_button": "Delete Workspace",
+    "changing_status": "Switching...",
+    "onboarding_title": "Create your first Workspace",
+    "onboarding_welcome_title": "Welcome to ConvertiKit!",
+    "onboarding_welcome_description": "To get started, create a workspace to organize your sites and campaigns.",
+    "create_form": {
+      "name_label": "Workspace Name",
+      "name_placeholder": "e.g., My New Project",
+      "creating_button": "Creating...",
+      "create_button": "Create Workspace",
+      "success_toast": "Workspace created successfully!"
+    },
+    "edit_form": {
+      "name_aria_label": "Edit workspace name",
+      "success_toast": "Workspace name updated!"
+    },
+    "invite_form": {
+      "email_label": "Member's Email",
+      "email_placeholder": "name@company.com",
+      "role_label": "Role",
+      "role_placeholder": "Select a role",
+      "role_member": "Member",
+      "role_admin": "Admin",
+      "sending_button": "Sending...",
+      "send_button": "Send Invitation"
+    },
+    "rename_dialog": {
+      "title": "Rename Workspace",
+      "description": "Enter a new name for your workspace.",
+      "save_button": "Save Changes",
+      "saving_button": "Saving..."
+    },
+    "delete_dialog": {
+      "title": "Delete Workspace",
+      "description": "This is a permanent action. All sites and campaigns within <strong>{workspaceName}</strong> will be deleted. This cannot be undone.",
+      "confirmation_label": "To confirm, type <strong>{workspaceName}</strong> below:",
+      "confirm_button": "Yes, delete workspace",
+      "success_toast": "Workspace deleted."
+    }
+  },
+  "es-ES": {
+    "selectWorkspace_label": "Seleccionar workspace",
+    "search_placeholder": "Buscar workspace...",
+    "empty_results": "No se encontró el workspace.",
+    "createWorkspace_button": "Crear Workspace",
+    "inviteMember_button": "Invitar Miembro",
+    "inviteMember_description": "Invita a un nuevo miembro a tu workspace <strong>{workspaceName}</strong>.",
+    "workspaceSettings_button": "Ajustes del Workspace",
+    "deleteWorkspace_button": "Eliminar Workspace",
+    "changing_status": "Cambiando...",
+    "onboarding_title": "Crea tu primer Workspace",
+    "onboarding_welcome_title": "¡Bienvenido a ConvertiKit!",
+    "onboarding_welcome_description": "Para empezar, crea un workspace para organizar tus sitios y campañas.",
+    "create_form": {
+      "name_label": "Nombre del Workspace",
+      "name_placeholder": "Ej: Mi Nuevo Proyecto",
+      "creating_button": "Creando...",
+      "create_button": "Crear Workspace",
+      "success_toast": "¡Workspace creado con éxito!"
+    },
+    "edit_form": {
+      "name_aria_label": "Editar nombre del workspace",
+      "success_toast": "¡Nombre del workspace actualizado!"
+    },
+    "invite_form": {
+      "email_label": "Correo del Miembro",
+      "email_placeholder": "nombre@empresa.com",
+      "role_label": "Rol",
+      "role_placeholder": "Seleccionar un rol",
+      "role_member": "Miembro",
+      "role_admin": "Admin",
+      "sending_button": "Enviando...",
+      "send_button": "Enviar Invitación"
+    },
+    "rename_dialog": {
+      "title": "Renombrar Workspace",
+      "description": "Introduce un nuevo nombre para tu workspace.",
+      "save_button": "Guardar Cambios",
+      "saving_button": "Guardando..."
+    },
+    "delete_dialog": {
+      "title": "Eliminar Workspace",
+      "description": "Esta es una acción permanente. Todos los sitios y campañas dentro de <strong>{workspaceName}</strong> serán eliminados. Esto no se puede deshacer.",
+      "confirmation_label": "Para confirmar, escribe <strong>{workspaceName}</strong> abajo:",
+      "confirm_button": "Sí, eliminar workspace",
+      "success_toast": "Workspace eliminado."
+    }
+  },
+  "pt-BR": {
+    "selectWorkspace_label": "Selecionar workspace",
+    "search_placeholder": "Buscar workspace...",
+    "empty_results": "Nenhum workspace encontrado.",
+    "createWorkspace_button": "Criar Workspace",
+    "inviteMember_button": "Convidar Membro",
+    "inviteMember_description": "Convide um novo membro para o seu workspace <strong>{workspaceName}</strong>.",
+    "workspaceSettings_button": "Configurações do Workspace",
+    "deleteWorkspace_button": "Excluir Workspace",
+    "changing_status": "Trocando...",
+    "onboarding_title": "Crie seu primeiro Workspace",
+    "onboarding_welcome_title": "Bem-vindo(a) à ConvertiKit!",
+    "onboarding_welcome_description": "Para começar, crie um workspace para organizar seus sites e campanhas.",
+    "create_form": {
+      "name_label": "Nome do Workspace",
+      "name_placeholder": "Ex: Meu Novo Projeto",
+      "creating_button": "Criando...",
+      "create_button": "Criar Workspace",
+      "success_toast": "Workspace criado com sucesso!"
+    },
+    "edit_form": {
+      "name_aria_label": "Editar nome do workspace",
+      "success_toast": "Nome do workspace atualizado!"
+    },
+    "invite_form": {
+      "email_label": "E-mail do Membro",
+      "email_placeholder": "nome@empresa.com",
+      "role_label": "Função",
+      "role_placeholder": "Selecionar uma função",
+      "role_member": "Membro",
+      "role_admin": "Admin",
+      "sending_button": "Enviando...",
+      "send_button": "Enviar Convite"
+    },
+    "rename_dialog": {
+      "title": "Renomear Workspace",
+      "description": "Digite um novo nome para o seu workspace.",
+      "save_button": "Salvar Alterações",
+      "saving_button": "Salvando..."
+    },
+    "delete_dialog": {
+      "title": "Excluir Workspace",
+      "description": "Esta é uma ação permanente. Todos os sites e campanhas dentro de <strong>{workspaceName}</strong> serão excluídos. Isso não pode ser desfeito.",
+      "confirmation_label": "Para confirmar, digite <strong>{workspaceName}</strong> abaixo:",
+      "confirm_button": "Sim, excluir workspace",
+      "success_toast": "Workspace excluído."
+    }
+  }
+}

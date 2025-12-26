@@ -1,0 +1,182 @@
+{
+  "en-US": {
+    "entityName": "Site",
+    "header": {
+      "title": "My Sites",
+      "description": "Manage and search your sites. Each site can have multiple campaigns.",
+      "searchPlaceholder": "Search by subdomain...",
+      "clearSearchAria": "Clear search",
+      "createSiteButton": "Create Site",
+      "createDialogTitle": "Create a new site"
+    },
+    "form": {
+      "nameLabel": "Site name",
+      "namePlaceholder": "My First Website",
+      "subdomainLabel": "Subdomain",
+      "subdomainInUseError": "This subdomain is already in use.",
+      "descriptionLabel": "Description (optional)",
+      "descriptionPlaceholder": "A site for my new affiliate campaign.",
+      "creatingButton": "Creating Site...",
+      "createButton": "Create Site"
+    },
+    "grid": {
+      "emptyStateTitle": "No sites found",
+      "emptyStateDescription": "Try another search or create a new site."
+    },
+    "card": {
+      "campaignCount": "{count, plural, one {# Campaign} other {# Campaigns}}",
+      "manageCampaignsButton": "Manage Campaigns",
+      "deleteSiteAriaLabel": "Delete site {subdomain}",
+      "openSiteAriaLabel": "Open site in a new tab",
+      "popoverTitle": "Quick Preview",
+      "popoverDescription": "A preview of the site will appear here. (Feature in development).",
+      "emptySiteNamePlaceholder": "Untitled Site"
+    },
+    "deleteDialog": {
+      "title": "Are you sure?",
+      "description": "This action is irreversible. The site <strong>{subdomain}</strong>, along with all its campaigns and data, will be permanently deleted.",
+      "confirmButton": "Yes, delete site",
+      "confirmation_label": "To confirm, type <strong>{subdomain}</strong> below:"
+    },
+    "errorState": {
+      "title": "Error Loading Sites",
+      "description": "Could not retrieve site information. Please try refreshing the page. Error ID: {errorId}"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Go to page {pageNumber}"
+    },
+    "toasts": {
+      "create_success": "Site created successfully!",
+      "update_name_success": "Site name updated successfully!",
+      "delete_success": "Site deleted successfully!"
+    },
+    "validationErrors": {
+      "name_required": "Site name is required.",
+      "name_too_short": "Name must be at least 3 characters.",
+      "subdomain_too_short": "Subdomain must be at least 3 characters.",
+      "subdomain_invalid_chars": "Only lowercase letters, numbers, and hyphens are allowed."
+    }
+  },
+  "es-ES": {
+    "entityName": "Sitio",
+    "header": {
+      "title": "Mis Sitios",
+      "description": "Gestiona y busca en tus sitios. Cada sitio puede tener múltiples campañas.",
+      "searchPlaceholder": "Buscar por subdominio...",
+      "clearSearchAria": "Limpiar búsqueda",
+      "createSiteButton": "Crear Sitio",
+      "createDialogTitle": "Crear un nuevo sitio"
+    },
+    "form": {
+      "nameLabel": "Nombre del sitio",
+      "namePlaceholder": "Mi Primer Sitio Web",
+      "subdomainLabel": "Subdominio",
+      "subdomainInUseError": "Este subdominio ya está en uso.",
+      "descriptionLabel": "Descripción (opcional)",
+      "descriptionPlaceholder": "Un sitio para mi nueva campaña de afiliados.",
+      "creatingButton": "Creando Sitio...",
+      "createButton": "Crear Sitio"
+    },
+    "grid": {
+      "emptyStateTitle": "No se encontraron sitios",
+      "emptyStateDescription": "Intenta con otra búsqueda o crea un nuevo sitio."
+    },
+    "card": {
+      "campaignCount": "{count, plural, one {# Campaña} other {# Campañas}}",
+      "manageCampaignsButton": "Gestionar Campañas",
+      "deleteSiteAriaLabel": "Eliminar sitio {subdomain}",
+      "openSiteAriaLabel": "Abrir sitio en una nueva pestaña",
+      "popoverTitle": "Previsualización Rápida",
+      "popoverDescription": "Una previsualización del sitio aparecerá aquí. (Funcionalidad en desarrollo).",
+      "emptySiteNamePlaceholder": "Sitio sin título"
+    },
+    "deleteDialog": {
+      "title": "¿Estás seguro?",
+      "description": "Esta acción es irreversible. El sitio <strong>{subdomain}</strong>, junto con todas sus campañas y datos, será eliminado permanentemente.",
+      "confirmButton": "Sí, eliminar sitio",
+      "confirmation_label": "Para confirmar, escribe <strong>{subdomain}</strong> abajo:"
+    },
+    "errorState": {
+      "title": "Error al Cargar Sitios",
+      "description": "No se pudo obtener la información de los sitios. Por favor, intenta recargar la página. ID de Error: {errorId}"
+    },
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "page": "Ir a la página {pageNumber}"
+    },
+    "toasts": {
+      "create_success": "¡Sitio creado con éxito!",
+      "update_name_success": "¡Nombre del sitio actualizado con éxito!",
+      "delete_success": "¡Sitio eliminado con éxito!"
+    },
+    "validationErrors": {
+      "name_required": "El nombre del sitio es requerido.",
+      "name_too_short": "El nombre debe tener al menos 3 caracteres.",
+      "subdomain_too_short": "El subdominio debe tener al menos 3 caracteres.",
+      "subdomain_invalid_chars": "Solo se permiten letras minúsculas, números y guiones."
+    }
+  },
+  "pt-BR": {
+    "entityName": "Site",
+    "header": {
+      "title": "Meus Sites",
+      "description": "Gerencie e pesquise seus sites. Cada site pode ter múltiplas campanhas.",
+      "searchPlaceholder": "Buscar por subdomínio...",
+      "clearSearchAria": "Limpar busca",
+      "createSiteButton": "Criar Site",
+      "createDialogTitle": "Criar um novo site"
+    },
+    "form": {
+      "nameLabel": "Nome do site",
+      "namePlaceholder": "Meu Primeiro Site",
+      "subdomainLabel": "Subdomínio",
+      "subdomainInUseError": "Este subdomínio já está em uso.",
+      "descriptionLabel": "Descrição (opcional)",
+      "descriptionPlaceholder": "Um site para minha nova campanha de afiliados.",
+      "creatingButton": "Criando Site...",
+      "createButton": "Criar Site"
+    },
+    "grid": {
+      "emptyStateTitle": "Nenhum site encontrado",
+      "emptyStateDescription": "Tente outra busca ou crie um novo site."
+    },
+    "card": {
+      "campaignCount": "{count, plural, one {# Campanha} other {# Campanhas}}",
+      "manageCampaignsButton": "Gerenciar Campanhas",
+      "deleteSiteAriaLabel": "Excluir site {subdomain}",
+      "openSiteAriaLabel": "Abrir site em uma nova aba",
+      "popoverTitle": "Visualização Rápida",
+      "popoverDescription": "Uma prévia do site aparecerá aqui. (Funcionalidade em desenvolvimento).",
+      "emptySiteNamePlaceholder": "Site sem título"
+    },
+    "deleteDialog": {
+      "title": "Você tem certeza?",
+      "description": "Esta ação é irreversível. O site <strong>{subdomain}</strong>, junto com todas as suas campanhas e dados, será excluído permanentemente.",
+      "confirmButton": "Sim, excluir site",
+      "confirmation_label": "Para confirmar, digite <strong>{subdomain}</strong> abaixo:"
+    },
+    "errorState": {
+      "title": "Erro ao Carregar Sites",
+      "description": "Não foi possível obter as informações dos sites. Por favor, tente recarregar a página. ID do Erro: {errorId}"
+    },
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Próxima",
+      "page": "Ir para a página {pageNumber}"
+    },
+    "toasts": {
+      "create_success": "Site criado com sucesso!",
+      "update_name_success": "Nome do site atualizado com sucesso!",
+      "delete_success": "Site excluído com sucesso!"
+    },
+    "validationErrors": {
+      "name_required": "O nome do site é obrigatório.",
+      "name_too_short": "O nome deve ter pelo menos 3 caracteres.",
+      "subdomain_too_short": "O subdomínio deve ter pelo menos 3 caracteres.",
+      "subdomain_invalid_chars": "Apenas letras minúsculas, números e hífens são permitidos."
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "en-US": {
+    "Header": {
+      "navLinks": {
+        "0": { "label": "Features", "href": "#features" },
+        "1": { "label": "How it Works", "href": "#process" },
+        "2": { "label": "Pricing", "href": "/pricing" }
+      },
+      "signIn": "Sign In",
+      "signUp": "Sign Up Free",
+      "openMenu": "Open menu"
+    },
+    "Hero": {
+      "title": "Build High-Performance Affiliate Campaigns with AI",
+      "subtitle": "Go from idea to published landing page in minutes. No code, just results.",
+      "ctaPrimary": "Start Now",
+      "ctaSecondary": "How it Works"
+    },
+    "SocialProof": {
+      "title": "Trusted by the world's best affiliate marketers",
+      "logos": {
+        "0": {
+          "name": "Vercel",
+          "src": "https://raw.githubusercontent.com/razpodesta/marketing-afiliados/main/public/images/logos/vercel.svg"
+        },
+        "1": {
+          "name": "Supabase",
+          "src": "https://raw.githubusercontent.com/razpodesta/marketing-afiliados/main/public/images/logos/supabase.svg"
+        },
+        "2": {
+          "name": "Next.js",
+          "src": "https://raw.githubusercontent.com/razpodesta/marketing-afiliados/main/public/images/logos/nextjs.svg"
+        },
+        "3": {
+          "name": "Sentry",
+          "src": "https://raw.githubusercontent.com/razpodesta/marketing-afiliados/main/public/images/logos/sentry.svg"
+        },
+        "4": {
+          "name": "Stripe",
+          "src": "https://raw.githubusercontent.com/razpodesta/marketing-afiliados/main/public/images/logos/stripe.svg"
+        }
+      }
+    },
+    "Features": {
+      "title": "A Suite of Tools, Unlimited Potential",
+      "subtitle": "Everything you need to scale your affiliate operations, powered by the most advanced technology.",
+      "features": {
+        "0": {
+          "icon": "LayoutTemplate",
+          "title": "AI Landing Builder",
+          "description": "Create high-converting sales and capture pages in minutes with our AI-guided builder."
+        },
+        "1": {
+          "icon": "FilePenLine",
+          "title": "AI Copywriter Pro",
+          "description": "Generate persuasive copy for your ads, emails, and landing pages that connects with your audience and sells."
+        },
+        "2": {
+          "icon": "ChartPie",
+          "title": "Predictive Analysis",
+          "description": "Our AI analyzes your metrics and gives you clear insights to optimize your campaigns and maximize your ROI."
+        }
+      }
+    },
+    "ProcessSteps": {
+      "tag": "The Process",
+      "title": "From Idea to Profit in 3 Simple Steps",
+      "description": "We've streamlined the entire workflow, so you can focus on strategy, not on technical details.",
+      "steps": {
+        "0": {
+          "stepNumber": "01",
+          "iconName": "MousePointerClick",
+          "title": "Build & Customize",
+          "description": "Select a high-converting template and customize it in minutes with our intuitive AI-powered drag-and-drop editor. No coding required.",
+          "checklist": {
+            "0": "Choose from a library of proven templates",
+            "1": "AI-assisted copy generation",
+            "2": "Integrate your brand identity"
+          }
+        },
+        "1": {
+          "stepNumber": "02",
+          "iconName": "Rocket",
+          "title": "Launch & Distribute",
+          "description": "Publish your campaign to a fast, global edge network with a single click. Use our free subdomain or connect your own.",
+          "checklist": {
+            "0": "One-click publishing",
+            "1": "Global CDN for maximum speed",
+            "2": "Custom domain support"
+          }
+        },
+        "2": {
+          "stepNumber": "03",
+          "iconName": "ChartBarBig",
+          "title": "Analyze & Optimize",
+          "description": "Our predictive analytics dashboard gives you clear, actionable insights. Understand your traffic and optimize for maximum ROI.",
+          "checklist": {
+            "0": "Real-time performance tracking",
+            "1": "A/B testing suggestions",
+            "2": "L.I.A. strategic recommendations"
+          }
+        }
+      }
+    },
+    "Testimonials": {
+      "tag": "Testimonials",
+      "title": "What Our Users Say",
+      "subtitle": "Real results from real marketers who have supercharged their business with ConvertiKit.",
+      "testimonials": {
+        "0": {
+          "quote": "ConvertiKit has been a game-changer for our agency. We've cut our campaign launch time by 90% and seen a significant uplift in conversions across the board. The AI copywriter alone is worth the price.",
+          "authorName": "Sarah J.",
+          "authorTitle": "Founder, Digital Growth Agency",
+          "authorImage": "https://api.dicebear.com/7.x/personas/svg?seed=SarahJ&size=64&backgroundColor=transparent"
+        },
+        "1": {
+          "quote": "As a solo affiliate marketer, I don't have time for complex tools. ConvertiKit is incredibly intuitive and the predictive analytics help me make smarter decisions. My profits have doubled since I started using it.",
+          "authorName": "Mike R.",
+          "authorTitle": "Super Affiliate, Health & Wellness Niche",
+          "authorImage": "https://api.dicebear.com/7.x/personas/svg?seed=MikeR&size=64&backgroundColor=transparent"
+        }
+      }
+    },
+    "Metrics": {
+      "metrics": {
+        "0": {
+          "iconName": "Zap",
+          "value": 98,
+          "suffix": "%",
+          "label": "Faster Campaign Launches"
+        },
+        "1": {
+          "iconName": "TrendingUp",
+          "prefix": "+",
+          "value": 35,
+          "suffix": "%",
+          "label": "Average Conversion Uplift"
+        },
+        "2": {
+          "iconName": "Users",
+          "value": 10000,
+          "suffix": "+",
+          "label": "Happy Marketers"
+        }
+      }
+    },
+    "FAQ": {
+      "tag": "FAQs",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Have questions? We have answers. If you can't find what you're looking for, feel free to contact our support team.",
+      "items": {
+        "0": {
+          "question": "Is there a free trial available?",
+          "answer": "Yes, we offer a free plan that includes all the basic features to get you started. No credit card is required to sign up."
+        },
+        "1": {
+          "question": "Can I use my own domain?",
+          "answer": "Absolutely. Our Pro plan allows you to connect your own custom domain for a fully branded experience."
+        }
+      },
+      "searchPlaceholder": "Search questions...",
+      "noResultsText": "No matching questions found.",
+      "clearSearchAriaLabel": "Clear search"
+    },
+    "SupportCTA": {
+      "title": "Still Have Questions?",
+      "description": "Our dedicated support team is here to help you succeed. Whether you're a beginner or an expert, we've got your back.",
+      "contactButtonText": "Contact Support",
+      "docsButtonText": "Read Docs"
+    },
+    "BottomCTA": {
+      "title": "Ready to Skyrocket Your Conversions?",
+      "subtitle": "Join thousands of elite affiliates who are building faster, converting higher, and scaling their business with ConvertiKit.",
+      "featuresTitle": "Get started with everything you need:",
+      "features": {
+        "0": "AI-Powered Landing Page Builder",
+        "1": "High-Performance Hosting Included",
+        "2": "Advanced Analytics & Tracking",
+        "3": "Unlimited Campaigns"
+      },
+      "ctaPrimaryText": "Get Started for Free",
+      "ctaPlaceholderText": "Enter your email",
+      "pricingNote": "Free Forever. No credit card required.",
+      "guaranteeNote": "100% Satisfaction Guarantee.",
+      "creditCardNote": "No credit card required."
+    },
+    "Footer": {
+      "brand_name": "ConvertiKit",
+      "logo_alt_text": "ConvertiKit Logo",
+      "slogan": "Your strategic co-pilot for affiliate marketing.",
+      "product": "Product",
+      "company": "Company",
+      "stayUpdated": "Stay Updated",
+      "newsletterPrompt": "Join our newsletter for the latest news and tips.",
+      "subscribe": "Subscribe",
+      "placeholder_email": "Enter your email...",
+      "allRightsReserved": "© {year} ConvertiKit. All rights reserved.",
+      "productLinks": {
+        "features": "Features",
+        "process": "How it Works",
+        "pricing": "Pricing"
+      },
+      "companyLinks": { "about": "About Us", "blog": "Blog" },
+      "legalLinks": { "privacy": "Privacy Policy", "terms": "Terms of Service" }
+    }
+  },
+  "es-ES": {},
+  "pt-BR": {}
+}

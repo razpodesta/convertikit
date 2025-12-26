@@ -1,0 +1,62 @@
+{
+  "en-US": {
+    "title": "Legal Notice / Imprint",
+    "content": {
+      "0": {
+        "title": "1. Corporate Information",
+        "body": {
+          "0": "MetaShark Tech, Florianópolis/SC, Brazil.",
+          "1": "Represented by: Raz Podestá, Chief Executive Officer.",
+          "2": "Contact: legal@convertikit.com"
+        }
+      },
+      "1": {
+        "title": "2. Liability for Content",
+        "body": {
+          "0": "As service providers, we are liable for own contents of these websites according to Sec. 7, paragraph 1 German Telemedia Act (TMG). However, according to Sec. 8 to 10 German Telemedia Act (TMG), service providers are not obligated to permanently monitor submitted or stored information or to search for evidences that indicate illegal activities.",
+          "1": "Legal obligations to removing information or to blocking the use of information remain unchallenged. In this case, liability is only possible at the time of knowledge about a specific violation of law."
+        }
+      }
+    }
+  },
+  "es-ES": {
+    "title": "Aviso Legal / Imprint",
+    "content": {
+      "0": {
+        "title": "1. Información Corporativa",
+        "body": {
+          "0": "MetaShark Tech, Florianópolis/SC, Brasil.",
+          "1": "Representada por: Raz Podestá, Director Ejecutivo.",
+          "2": "Contacto: legal@convertikit.com"
+        }
+      },
+      "1": {
+        "title": "2. Responsabilidad por el Contenido",
+        "body": {
+          "0": "Como proveedores de servicios, somos responsables de los contenidos propios de estos sitios web de acuerdo con el § 7, párrafo 1 de la Ley alemana de Telemedia (TMG). Sin embargo, de acuerdo con los §§ 8 a 10 de la TMG, los proveedores de servicios no están obligados a monitorear permanentemente la información transmitida o almacenada ni a buscar evidencias que indiquen actividades ilegales.",
+          "1": "Las obligaciones legales de eliminar información o bloquear el uso de la información no se ven afectadas. En este caso, la responsabilidad solo es posible en el momento del conocimiento de una violación específica de la ley."
+        }
+      }
+    }
+  },
+  "pt-BR": {
+    "title": "Aviso Legal / Imprint",
+    "content": {
+      "0": {
+        "title": "1. Informações Corporativas",
+        "body": {
+          "0": "MetaShark Tech, Florianópolis/SC, Brasil.",
+          "1": "Representado por: Raz Podestá, Diretor Executivo.",
+          "2": "Contato: legal@convertikit.com"
+        }
+      },
+      "1": {
+        "title": "2. Responsabilidade pelo Conteúdo",
+        "body": {
+          "0": "Como provedores de serviços, somos responsáveis pelos nossos próprios conteúdos nestes sites de acordo com o § 7, parágrafo 1 da Lei Alemã de Telemídia (TMG). No entanto, de acordo com os §§ 8 a 10 da TMG, os provedores de serviços não são obrigados a monitorar permanentemente as informações transmitidas ou armazenadas ou a procurar evidências que indiquem atividades ilegais.",
+          "1": "As obrigações legais de remover informações ou de bloquear o uso de informações permanecem inalteradas. Neste caso, a responsabilidade só é possível no momento do conhecimento de uma violação específica da lei."
+        }
+      }
+    }
+  }
+}

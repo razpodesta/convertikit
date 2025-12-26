@@ -1,0 +1,65 @@
+{
+  "en-US": {
+    "title": "Support Center",
+    "content": {
+      "0": {
+        "title": "1. Get Immediate Assistance",
+        "body": {
+          "0": "Our dedicated support team is available to assist you with any questions or issues you may have. For urgent matters, please use the chat widget.",
+          "1": "For technical support, please contact us at support@convertikit.com."
+        }
+      },
+      "1": {
+        "title": "2. Browse Our Knowledge Base",
+        "body": {
+          "0": "Many common questions are answered in our extensive documentation. Search for guides, tutorials, and FAQs to find the information you need quickly.",
+          "1": "Visit our comprehensive Knowledge Base for self-service support."
+        }
+      }
+    },
+    "contact_email_text": "Contact us via email",
+    "knowledge_base_link_text": "Visit Knowledge Base"
+  },
+  "es-ES": {
+    "title": "Centro de Soporte",
+    "content": {
+      "0": {
+        "title": "1. Obtén Asistencia Inmediata",
+        "body": {
+          "0": "Nuestro equipo de soporte dedicado está disponible para ayudarte con cualquier pregunta o problema que puedas tener. Para asuntos urgentes, utiliza el widget de chat.",
+          "1": "Para soporte técnico, por favor contáctanos en soporte@convertikit.com."
+        }
+      },
+      "1": {
+        "title": "2. Explora Nuestra Base de Conocimiento",
+        "body": {
+          "0": "Muchas preguntas comunes tienen respuesta en nuestra extensa documentación. Busca guías, tutoriales y FAQs para encontrar la información que necesitas rápidamente.",
+          "1": "Visita nuestra completa Base de Conocimiento para soporte de auto-servicio."
+        }
+      }
+    },
+    "contact_email_text": "Contáctanos por email",
+    "knowledge_base_link_text": "Visita la Base de Conocimiento"
+  },
+  "pt-BR": {
+    "title": "Centro de Suporte",
+    "content": {
+      "0": {
+        "title": "1. Obtenha Assistência Imediata",
+        "body": {
+          "0": "Nossa equipe de suporte dedicada está disponível para ajudá-lo com qualquer dúvida ou problema que você possa ter. Para assuntos urgentes, utilize o widget de chat.",
+          "1": "Para suporte técnico, por favor, entre em contato em suporte@convertikit.com."
+        }
+      },
+      "1": {
+        "title": "2. Navegue em Nossa Base de Conhecimento",
+        "body": {
+          "0": "Muitas perguntas comuns são respondidas em nossa extensa documentação. Pesquise por guias, tutoriais e FAQs para encontrar as informações que você precisa rapidamente.",
+          "1": "Visite nossa Base de Conhecimento completa para suporte de autoatendimento."
+        }
+      }
+    },
+    "contact_email_text": "Contate-nos por e-mail",
+    "knowledge_base_link_text": "Visite a Base de Conhecimento"
+  }
+}
